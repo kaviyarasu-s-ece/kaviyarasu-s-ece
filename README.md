@@ -1,11 +1,12 @@
-## im kaviyarasu
-##skills
--C programming
--python
--html
--css
--java script
--linux
--react
--git
--c++
+## 👋 Hi, I'm Kaviyarasu
+
+## 🧠 Skills
+- C Programming
+- Python
+- HTML
+- CSS
+- JavaScript
+- Linux
+- React
+- Git
+- C++
