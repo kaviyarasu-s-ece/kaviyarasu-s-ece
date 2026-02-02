@@ -10,3 +10,4 @@
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![Embedded Systems](https://img.shields.io/badge/Embedded%20Systems-2C3E50?style=for-the-badge&logo=arduino&logoColor=white)
